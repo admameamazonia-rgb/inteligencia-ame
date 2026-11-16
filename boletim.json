@@ -1,159 +1,119 @@
 {
-  "data": "09/11/2026 - 17:49",
+  "data": "16/11/2026 - 17:29",
   "cards": [
     {
-      "categoria": "Parcerias",
-      "icone": "🎁",
-      "cor": "#68BB8A",
-      "orgao": "Correios",
-      "titulo": "Campanha Papai Noel dos Correios: Apoio à Infância Vulnerável",
-      "resumo": "Oportunidade para a AME-AMAZÔNIA mobilizar a comunidade e adotar cartas de crianças em situação de vulnerabilidade, garantindo presentes de Natal e apoio social.",
-      "aplicabilidade": "Fortalecer a atuação em assistência social e engajamento comunitário, beneficiando crianças em Manaus e região, alinhado ao público-alvo em vulnerabilidade.",
-      "link": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-11/correios-campanha-ja-recebeu-mais-de-100-mil-cartas-para-o-papai-noel"
-    },
-    {
       "categoria": "Tecnologia",
-      "icone": "₿",
+      "icone": "🤖",
       "cor": "#2E7D22",
-      "orgao": "Banco Central do Brasil",
-      "titulo": "Regulamentação de Criptoativos: Oportunidades em Tecnologia Financeira",
-      "resumo": "BC divulga lista de empresas aptas a operar com criptoativos, indicando amadurecimento do mercado. Potencial para educação e inclusão financeira digital.",
-      "aplicabilidade": "Explorar a criação de programas de capacitação em novas tecnologias financeiras para jovens e empreendedores, visando inclusão produtiva e multiempreendedorismo.",
-      "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/bc-passa-divulgar-lista-de-empresas-aptas-operar-com-criptoativos"
+      "orgao": "Porto Digital / Cesar School",
+      "titulo": "Projeto de Robótica para Inclusão de Jovens em Vulnerabilidade",
+      "resumo": "Iniciativa do REC’n’Play e Cesar School capacita jovens em medida socioeducativa com robótica computacional, promovendo desenvolvimento social e tecnológico. Foco em resolução de problemas e reinserção.",
+      "aplicabilidade": "A AME-AMAZÔNIA pode adaptar e replicar este modelo de oficina de robótica para jovens em Manaus/Região Norte, buscando parcerias locais e financiamento para inclusão produtiva e tecnológica.",
+      "link": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-11/jovens-com-medida-socioeducativa-tem-oficina-de-robotica-no-recnplay"
     },
     {
       "categoria": "Editais",
-      "icone": "🌳",
-      "cor": "#2E7D22",
-      "orgao": "Fundo Amazônia",
-      "titulo": "Fundo Amazônia: Potenciais Editais para Projetos Sustentáveis na Região Norte",
-      "resumo": "Acompanhamento dos eixos de atuação e projetos em destaque do Fundo Amazônia, principal fonte de recursos para iniciativas de meio ambiente e desenvolvimento sustentável na região.",
-      "aplicabilidade": "Identificar e preparar propostas para editais alinhados com Meio Ambiente, Empreendedorismo Verde e Inclusão Produtiva para comunidades ribeirinhas e empreendedores rurais.",
-      "link": "https://www.fundoamazonia.gov.br"
+      "icone": "♻️",
+      "cor": "#68BB8A",
+      "orgao": "CNI / Mercado Financeiro",
+      "titulo": "Oportunidades de Financiamento em Economia Circular no Brasil",
+      "resumo": "Estudo da CNI revela mercado de R$ 31 a R$ 90,7 bilhões em economia circular, com foco em gestão de resíduos, reciclagem e recuperação de materiais. Há recursos para projetos de design sustentável e eficiência.",
+      "aplicabilidade": "A AME-AMAZÔNIA pode buscar linhas de crédito, editais e fundos para projetos de empreendedorismo verde, gestão de resíduos e bioinsumos para comunidades ribeirinhas e empreendedores rurais.",
+      "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/economia-circular-movimenta-ate-r-907-bilhoes-no-brasil-aponta-cni"
     },
     {
       "categoria": "Parcerias",
-      "icone": "🧑‍🎓",
+      "icone": "🌳",
+      "cor": "#2E7D22",
+      "orgao": "Fundo Amazônia",
+      "titulo": "Potencial de Colaboração com o Fundo Amazônia para Projetos Sustentáveis",
+      "resumo": "O Fundo Amazônia financia projetos de combate ao desmatamento e desenvolvimento sustentável na região. Seus eixos de atuação e projetos em destaque são alinhados ao foco da AME-AMAZÔNIA.",
+      "aplicabilidade": "A AME-AMAZÔNIA deve explorar os eixos de atuação e editais do Fundo Amazônia para submeter projetos de multiempreendedorismo, inclusão produtiva e empreendedorismo verde na Região Norte.",
+      "link": "https://www.fundoamazonia.gov.br"
+    },
+    {
+      "categoria": "Editais",
+      "icone": "🔍",
       "cor": "#68BB8A",
-      "orgao": "CIEE",
-      "titulo": "Parceria Estratégica com CIEE para Programas de Jovem Aprendiz",
-      "resumo": "O CIEE é um parceiro consolidado em programas de Jovem Aprendiz. Oportunidade de colaboração para capacitação e inserção de jovens no mercado de trabalho.",
-      "aplicabilidade": "Desenvolver e expandir programas de educação e inclusão produtiva para jovens em vulnerabilidade, alavancando a expertise do CIEE na Região Norte.",
+      "orgao": "Prosas Editais / Mapa OSC IPEA / Capta Oportunidades",
+      "titulo": "Plataformas Essenciais para Busca de Editais e Oportunidades",
+      "resumo": "Plataformas como Prosas, Mapa OSC IPEA e Capta oferecem monitoramento de editais e fontes de financiamento para organizações sociais e projetos socioambientais.",
+      "aplicabilidade": "A equipe da AME-AMAZÔNIA deve realizar monitoramento contínuo dessas plataformas para identificar editais e chamadas públicas alinhadas aos seus focos e público-alvo.",
+      "link": "https://capta.org.br/fontes-de-financiamento/oportunidades/"
+    },
+    {
+      "categoria": "Parcerias",
+      "icone": "🤝",
+      "cor": "#2E7D22",
+      "orgao": "CIEE / Instituto Localiza / Instituto MRV",
+      "titulo": "Colaboração com Instituições Focadas em Juventude e Educação",
+      "resumo": "CIEE, Instituto Localiza e Instituto MRV são organizações com programas e editais voltados para a juventude, educação, aprendizagem e desenvolvimento social.",
+      "aplicabilidade": "A AME-AMAZÔNIA pode estabelecer contato para parcerias em programas de Jovem Aprendiz, capacitação tecnológica e projetos de assistência social para jovens em vulnerabilidade.",
       "link": "https://portal.ciee.org.br/universo-ciee/ciee-premio-reclame-aqui-2026/"
     },
     {
       "categoria": "Parcerias",
       "icone": "💡",
       "cor": "#68BB8A",
-      "orgao": "Sebrae Amazonas",
-      "titulo": "Colaboração com Sebrae AM para Fomento ao Multiempreendedorismo",
-      "resumo": "O Sebrae AM oferece consultorias e capacitações essenciais para empreendedores. Potencial para parcerias em programas de fomento ao multiempreendedorismo e empreendedorismo verde.",
-      "aplicabilidade": "Fortalecer a oferta de suporte e capacitação para empreendedores rurais e indivíduos em vulnerabilidade, impulsionando a inclusão produtiva em Manaus e região.",
+      "orgao": "Sebrae AM",
+      "titulo": "Oportunidades de Consultoria e Capacitação para Empreendedores",
+      "resumo": "O Sebrae Amazonas oferece diversos serviços de consultoria e capacitação para micro e pequenos empreendedores, essenciais para o desenvolvimento de negócios locais.",
+      "aplicabilidade": "A AME-AMAZÔNIA pode firmar parceria com o Sebrae AM para levar consultoria e cursos de empreendedorismo (inclusive verde) para seu público-alvo, como comunidades ribeirinhas e empreendedores rurais.",
       "link": "https://am.loja.sebrae.com.br/"
     },
     {
       "categoria": "Parcerias",
-      "icone": "📚",
-      "cor": "#68BB8A",
-      "orgao": "IEL Amazonas",
-      "titulo": "Parceria com IEL AM para Cursos e Desenvolvimento de Jovens e Empreendedores",
-      "resumo": "O IEL AM oferece cursos e programas de desenvolvimento profissional. Oportunidade de parceria para qualificar jovens e empreendedores rurais.",
-      "aplicabilidade": "Ampliar a oferta de educação e capacitação, preparando o público-alvo para o mercado de trabalho e o multiempreendedorismo na Região Norte.",
-      "link": "https://www.iel-am.org.br/"
-    },
-    {
-      "categoria": "Parcerias",
-      "icone": "🤝",
+      "icone": "🌿",
       "cor": "#2E7D22",
-      "orgao": "Fundação Amazônia Sustentável (FAS)",
-      "titulo": "Potencial de Parceria com FAS Amazônia em Projetos Socioambientais",
-      "resumo": "A FAS atua na conservação ambiental e desenvolvimento comunitário na Amazônia. Grande alinhamento com os focos da AME-AMAZÔNIA para projetos conjuntos.",
-      "aplicabilidade": "Desenvolver projetos de empreendedorismo verde, inclusão produtiva e assistência social em comunidades ribeirinhas, aproveitando a expertise e alcance da FAS.",
+      "orgao": "FAS Amazônia (Fundação Amazônia Sustentável)",
+      "titulo": "Aliança para Conservação e Desenvolvimento Sustentável na Amazônia",
+      "resumo": "A FAS Amazônia atua na conservação ambiental e desenvolvimento sustentável, com foco em comunidades da floresta. Suas frentes de atuação são alinhadas aos objetivos da AME-AMAZÔNIA.",
+      "aplicabilidade": "A AME-AMAZÔNIA deve buscar a FAS Amazônia para desenvolver projetos conjuntos de meio ambiente, empreendedorismo verde e inclusão produtiva para comunidades ribeirinhas.",
       "link": "https://fas-amazonia.org/"
-    },
-    {
-      "categoria": "Editais",
-      "icone": "💰",
-      "cor": "#2E7D22",
-      "orgao": "Fundação Banco do Brasil",
-      "titulo": "Editais da Fundação BB para Projetos de Impacto Social e Ambiental",
-      "resumo": "A FBB é uma importante financiadora de projetos em diversas áreas, incluindo tecnologias sociais. Monitorar seus editais é crucial para captação de recursos.",
-      "aplicabilidade": "Submeter projetos alinhados com multiempreendedorismo, inclusão produtiva, meio ambiente, educação e assistência social, com foco em soluções inovadoras.",
-      "link": "https://fbb.org.br/"
-    },
-    {
-      "categoria": "Parcerias",
-      "icone": "🚀",
-      "cor": "#68BB8A",
-      "orgao": "Instituto Localiza",
-      "titulo": "Parceria com Instituto Localiza para Programas de Desenvolvimento da Juventude",
-      "resumo": "O Instituto Localiza foca no desenvolvimento e conexão da juventude. Potencial para colaboração em programas de capacitação e inserção de jovens.",
-      "aplicabilidade": "Criar ou fortalecer programas de educação e inclusão produtiva para jovens, oferecendo oportunidades de crescimento e empregabilidade.",
-      "link": "https://www.institutolocaliza.org/"
-    },
-    {
-      "categoria": "Editais",
-      "icone": "🏫",
-      "cor": "#68BB8A",
-      "orgao": "Instituto MRV",
-      "titulo": "Oportunidades de Financiamento para Projetos de Educação do Instituto MRV",
-      "resumo": "O Instituto MRV apoia iniciativas educacionais. Monitorar seus editais e chamadas para projetos que promovam a educação e o desenvolvimento comunitário.",
-      "aplicabilidade": "Submeter projetos de educação para jovens e comunidades em vulnerabilidade, buscando recursos para expandir as ações da AME-AMAZÔNIA.",
-      "link": "https://institutomrv.com.br/"
-    },
-    {
-      "categoria": "Tecnologia",
-      "icone": "🔍",
-      "cor": "#2E7D22",
-      "orgao": "Prosas, Mapa OSC IPEA, Capta Oportunidades",
-      "titulo": "Plataformas Essenciais para Captação de Recursos e Editais",
-      "resumo": "Utilização contínua de plataformas como Prosas, Mapa OSC IPEA e Capta para identificar editais, fontes de financiamento e guias para elaboração de projetos socioambientais.",
-      "aplicabilidade": "Otimizar a busca por oportunidades de financiamento e parcerias, garantindo que a AME-AMAZÔNIA esteja sempre atualizada sobre os editais abertos e melhores práticas.",
-      "link": "https://produtos.prosas.com.br/editais"
     }
   ],
   "gestao": {
     "prioridades": {
       "alta": [
-        "Analisar editais abertos do Fundo Amazônia e Fundação Banco do Brasil",
-        "Iniciar contato com FAS Amazônia, Sebrae AM e IEL AM para parcerias estratégicas",
-        "Planejar participação na Campanha Papai Noel dos Correios"
+        "Analisar editais do Fundo Amazônia e Capta Oportunidades",
+        "Iniciar contato com Porto Digital/Cesar School para modelo de robótica",
+        "Mapear linhas de financiamento para Economia Circular (CNI)"
       ],
       "media": [
-        "Estudar viabilidade de programas de capacitação em criptoativos para empreendedores",
-        "Mapear oportunidades de parceria com Instituto Localiza e Instituto MRV",
-        "Revisar e otimizar o uso das plataformas de editais (Prosas, Mapa OSC, Capta)"
+        "Agendar reunião com Sebrae AM para parceria em capacitação",
+        "Contatar CIEE, Instituto Localiza e Instituto MRV para programas de jovens",
+        "Explorar parcerias com FAS Amazônia para projetos ambientais"
       ],
       "baixa": [
-        "Monitorar notícias sobre Pix e Geração Z para insights estratégicos de inclusão financeira e mercado",
-        "Manter relacionamento institucional com a Prefeitura de Manaus e Suframa para futuras colaborações"
+        "Desenvolver projeto piloto de robótica para jovens em Manaus",
+        "Elaborar proposta detalhada para o Fundo Amazônia"
       ]
     },
     "acoes": [
       {
-        "acao": "Pesquisar editais abertos do Fundo Amazônia e Fundação BB, identificando alinhamento com os focos da AME-AMAZÔNIA.",
+        "acao": "Monitorar editais e oportunidades nas plataformas Prosas, Mapa OSC IPEA e Capta.",
         "responsavel": "Diretor(a) de RIG",
-        "prazo": "3 dias"
-      },
-      {
-        "acao": "Agendar reuniões com representantes da FAS Amazônia, Sebrae AM e IEL AM para apresentar a AME-AMAZÔNIA e explorar sinergias.",
-        "responsavel": "Diretor(a) Executivo(a)",
         "prazo": "7 dias"
       },
       {
-        "acao": "Elaborar plano de ação detalhado para a participação na Campanha Papai Noel dos Correios, incluindo logística e mobilização.",
-        "responsavel": "Diretor(a) de Comunicação",
-        "prazo": "5 dias"
-      },
-      {
-        "acao": "Realizar estudo preliminar sobre a demanda e viabilidade de programas de capacitação em criptoativos para empreendedores e jovens.",
-        "responsavel": "Diretor(a) de RIG",
+        "acao": "Entrar em contato com Porto Digital e Cesar School para entender o modelo do projeto de robótica.",
+        "responsavel": "Diretor(a) Executivo(a)",
         "prazo": "10 dias"
       },
       {
-        "acao": "Atualizar cadastro e configurar alertas personalizados nas plataformas Prosas, Mapa OSC IPEA e Capta Oportunidades.",
-        "responsavel": "Diretor(a) de RIG",
-        "prazo": "2 dias"
+        "acao": "Pesquisar e compilar informações sobre linhas de financiamento para economia circular, conforme estudo da CNI.",
+        "responsavel": "Diretor(a) Financeiro(a)",
+        "prazo": "15 dias"
+      },
+      {
+        "acao": "Preparar apresentação institucional para potenciais parcerias (CIEE, Localiza, MRV, Sebrae AM, FAS Amazônia).",
+        "responsavel": "Diretor(a) de Comunicação",
+        "prazo": "10 dias"
+      },
+      {
+        "acao": "Agendar reunião com representantes do Fundo Amazônia para discutir eixos de atuação e oportunidades de submissão de projetos.",
+        "responsavel": "Diretor(a) Presidente",
+        "prazo": "20 dias"
       }
     ]
   }
