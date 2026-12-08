@@ -1,195 +1,50 @@
 {
-  "data": "30/11/2026 - 20:46",
+  "data": "07/12/2026 - 21:02",
   "cards": [
     {
-      "categoria": "Legislação",
-      "icone": "🤝",
-      "cor": "#2E7D22",
-      "orgao": "Governo Federal (Presidência da República)",
-      "titulo": "Regularização Fundiária para Comunidades Quilombolas e Casas da Igualdade Racial",
-      "resumo": "Governo Federal entrega 26 títulos de domínio a 17 territórios quilombolas e anuncia 10 novas Casas da Igualdade Racial em 2027, fortalecendo direitos e acesso a políticas públicas para populações negras.",
-      "aplicabilidade": "A AME-AMAZÔNIA pode buscar parcerias com o governo para apoiar a inclusão produtiva e assistência social nessas comunidades, replicar modelos de Casas da Igualdade Racial ou oferecer suporte jurídico/social.",
-      "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-11/lula-entrega-titulos-de-dominio-17-comunidades-quilombolas"
-    },
-    {
       "categoria": "Editais",
-      "icone": "🌳",
-      "cor": "#68BB8A",
-      "orgao": "Fundo Amazônia",
-      "titulo": "Oportunidades de Financiamento para Projetos na Amazônia",
-      "resumo": "O Fundo Amazônia é uma fonte crucial de recursos para iniciativas de conservação e desenvolvimento sustentável na região. Acompanhar seus eixos de atuação e projetos em destaque é fundamental para novas propostas.",
-      "aplicabilidade": "A AME-AMAZÔNIA deve monitorar ativamente os editais e chamadas do Fundo Amazônia, alinhando seus projetos de multiempreendedorismo, empreendedorismo verde e inclusão produtiva com os eixos de atuação do Fundo.",
-      "link": "https://www.fundoamazonia.gov.br"
-    },
-    {
-      "categoria": "Editais",
-      "icone": "🎓",
+      "icone": "🎯",
       "cor": "#2E7D22",
       "orgao": "Prefeitura de Manaus",
-      "titulo": "Edital Qualifica+ Manaus: R$ 500 mil para Qualificação Profissional",
-      "resumo": "A Prefeitura de Manaus lançou o edital Qualifica+, disponibilizando R$ 500 mil para programas de qualificação profissional, visando impulsionar a carreira e a inclusão produtiva na cidade.",
-      "aplicabilidade": "A AME-AMAZÔNIA pode submeter propostas para oferecer cursos e treinamentos alinhados ao seu foco em educação (jovem aprendiz) e inclusão produtiva para jovens e indivíduos em vulnerabilidade em Manaus.",
+      "titulo": "Edital Qualifica+ em Manaus",
+      "resumo": "Aporte de R$ 500 mil voltado para capacitação profissional e desenvolvimento de carreiras, fomentando a inclusão produtiva local.",
+      "aplicabilidade": "A AME-AMAZÔNIA pode submeter propostas para captar recursos destinados aos programas de capacitação de jovens e empreendedores em Manaus.",
       "link": "https://www.portalmarcossantos.com.br/2025/09/19/r-500-mil-para-a-sua-carreira-manaus-lanca-edital-qualifica/"
     },
     {
-      "categoria": "Parcerias",
-      "icone": "💡",
-      "cor": "#68BB8A",
-      "orgao": "Sebrae Amazonas",
-      "titulo": "Consultorias e Apoio ao Empreendedorismo no Amazonas",
-      "resumo": "O Sebrae AM oferece diversos serviços de consultoria e apoio para micro e pequenos empreendedores, abrangendo desde a formalização até a gestão e inovação de negócios.",
-      "aplicabilidade": "A AME-AMAZÔNIA deve fortalecer a parceria com o Sebrae AM para oferecer suporte técnico e capacitação em multiempreendedorismo e empreendedorismo verde aos seus públicos-alvo, especialmente empreendedores rurais.",
-      "link": "https://am.loja.sebrae.com.br/"
-    },
-    {
-      "categoria": "Parcerias",
-      "icone": "🤖",
-      "cor": "#2E7D22",
-      "orgao": "FIEAM / SESI Amazonas",
-      "titulo": "Festival SESI de Educação: Robótica e Inovação para Jovens",
-      "resumo": "O Festival SESI de Educação premia campeões de robótica e destaca projetos de inovação científica, demonstrando o potencial de programas educacionais focados em tecnologia para jovens.",
-      "aplicabilidade": "A AME-AMAZÔNIA pode buscar colaboração com SESI/FIEAM para desenvolver ou integrar programas de educação tecnológica e robótica para jovens, alinhando-se ao foco em Educação e Tecnologia.",
-      "link": "https://fieam.org.br/festival-sesi-de-educacao-consagra-campeoes-da-robotic"
-    },
-    {
-      "categoria": "Parcerias",
-      "icone": "📈",
-      "cor": "#68BB8A",
-      "orgao": "Instituto Euvaldo Lodi (IEL AM)",
-      "titulo": "Oportunidades de Cursos e Desenvolvimento de Carreira",
-      "resumo": "O IEL AM oferece cursos e programas para impulsionar a carreira e o destaque no mercado de trabalho, com foco na qualificação profissional e inserção de jovens.",
-      "aplicabilidade": "A AME-AMAZÔNIA deve estabelecer ou fortalecer parceria com o IEL AM para encaminhar jovens aprendizes e indivíduos em vulnerabilidade para cursos e programas de desenvolvimento profissional.",
-      "link": "https://www.iel-am.org.br/"
-    },
-    {
-      "categoria": "Parcerias",
-      "icone": "🌿",
-      "cor": "#2E7D22",
-      "orgao": "Fundação Amazônia Sustentável (FAS)",
-      "titulo": "Apoio à Conservação Ambiental e Comunidades da Floresta",
-      "resumo": "A FAS atua na conservação ambiental e no apoio a comunidades que cuidam da floresta, com foco em desenvolvimento sustentável e bem-estar social na Amazônia.",
-      "aplicabilidade": "A AME-AMAZÔNIA pode buscar parcerias estratégicas com a FAS para projetos de empreendedorismo verde, inclusão produtiva e assistência social para comunidades ribeirinhas e empreendedores rurais.",
-      "link": "https://fas-amazonia.org/"
-    },
-    {
-      "categoria": "Parcerias",
-      "icone": "🚀",
-      "cor": "#68BB8A",
-      "orgao": "Instituto Localiza",
-      "titulo": "Programas de Conexão e Desenvolvimento para a Juventude",
-      "resumo": "O Instituto Localiza foca em ativar conexões e oportunidades para o desenvolvimento da juventude, com programas que visam a inclusão e o crescimento profissional.",
-      "aplicabilidade": "A AME-AMAZÔNIA pode explorar parcerias com o Instituto Localiza para programas de educação, capacitação e inserção de jovens no mercado de trabalho, alinhando-se ao foco em Jovem Aprendiz e Inclusão Produtiva.",
-      "link": "https://www.institutolocaliza.org/"
-    },
-    {
-      "categoria": "Editais",
-      "icone": "📚",
-      "cor": "#2E7D22",
-      "orgao": "Capta Oportunidades",
-      "titulo": "Guia para Elaboração de Projetos Socioambientais Comunitários",
-      "resumo": "A Capta oferece um guia prático para a elaboração de pequenos projetos socioambientais, focado em organizações de base comunitária, essencial para acesso a financiamentos.",
-      "aplicabilidade": "A AME-AMAZÔNIA pode utilizar este guia para capacitar suas equipes e as comunidades parceiras na elaboração de projetos, aumentando a chance de captação de recursos para iniciativas de meio ambiente e inclusão produtiva.",
-      "link": "https://capta.org.br/fontes-de-financiamento/oportunidades/"
-    },
-    {
-      "categoria": "Editais",
-      "icone": "🔍",
-      "cor": "#68BB8A",
-      "orgao": "Prosas / Mapa OSC IPEA",
-      "titulo": "Monitoramento de Editais e Oportunidades para OSCs",
-      "resumo": "Plataformas como Prosas e Mapa OSC IPEA são centrais para encontrar e divulgar editais e oportunidades de financiamento para organizações da sociedade civil.",
-      "aplicabilidade": "A AME-AMAZÔNIA deve manter um monitoramento constante dessas plataformas para identificar novos editais e chamadas que se alinhem com seus focos de atuação, além de considerar divulgar suas próprias iniciativas.",
-      "link": "https://produtos.prosas.com.br/editais"
-    },
-    {
-      "categoria": "Parcerias",
-      "icone": "🧑‍🎓",
-      "cor": "#2E7D22",
-      "orgao": "CIEE",
-      "titulo": "Programas de Estágio e Jovem Aprendiz",
-      "resumo": "O CIEE é uma instituição chave na promoção de programas de estágio e jovem aprendiz, conectando estudantes e empresas para o desenvolvimento profissional.",
-      "aplicabilidade": "A AME-AMAZÔNIA deve manter e fortalecer a parceria com o CIEE para a implementação de programas de Jovem Aprendiz, oferecendo oportunidades de educação e inclusão produtiva para jovens em Manaus e Região Norte.",
-      "link": "https://portal.ciee.org.br/"
-    },
-    {
       "categoria": "Legislação",
-      "icone": "📑",
+      "icone": "📜",
       "cor": "#68BB8A",
       "orgao": "SUFRAMA",
-      "titulo": "Cadastro CADSUF para Incentivos Fiscais na Zona Franca",
-      "resumo": "O cadastro ativo no CADSUF é obrigatório para acesso a incentivos fiscais como IBS e CBS na Zona Franca de Manaus, impactando empresas e empreendedores locais.",
-      "aplicabilidade": "A AME-AMAZÔNIA pode orientar empreendedores apoiados, especialmente aqueles com foco em tecnologia ou multiempreendedorismo na ZFM, sobre a importância e o processo de manutenção do CADSUF ativo para aproveitamento de benefícios fiscais.",
+      "titulo": "Obrigatoriedade do Cadastro CADSUF",
+      "resumo": "Cadastro ativo no CADSUF tornou-se obrigatório para assegurar o acesso aos incentivos fiscais do IBS e da CBS na Zona Franca.",
+      "aplicabilidade": "O Diretor(a) Financeiro(a) e a contabilidade da AME-AMAZÔNIA devem verificar a regularidade institucional para garantir conformidade e parcerias.",
       "link": "https://www.gov.br/suframa/pt-br/sistemas/avisos/avisos2026"
-    },
-    {
-      "categoria": "Parcerias",
-      "icone": "🏘️",
-      "cor": "#2E7D22",
-      "orgao": "Instituto MRV",
-      "titulo": "Parcerias para Programas de Voluntariado e Impacto Social",
-      "resumo": "O Instituto MRV é reconhecido por sua gestão de voluntariado e atuação em impacto social, buscando conexões para o desenvolvimento de comunidades.",
-      "aplicabilidade": "A AME-AMAZÔNIA pode explorar o Instituto MRV como um potencial parceiro para programas de assistência social, educação ou projetos comunitários, aproveitando sua expertise em voluntariado e responsabilidade social.",
-      "link": "https://institutomrv.com.br/"
-    },
-    {
-      "categoria": "Editais",
-      "icone": "💧",
-      "cor": "#68BB8A",
-      "orgao": "Capta Oportunidades (exemplo de projeto)",
-      "titulo": "Modelo de Projeto Socioambiental: Floresta Viva – Águas do São Francisco",
-      "resumo": "O projeto 'Floresta Viva – Águas do São Francisco' serve como um exemplo de iniciativa socioambiental com foco em recursos hídricos e conservação, relevante para inspiração.",
-      "aplicabilidade": "Embora focado no São Francisco, o modelo de projeto pode inspirar a AME-AMAZÔNIA a desenvolver iniciativas similares de empreendedorismo verde e meio ambiente para comunidades ribeirinhas na Região Norte, buscando financiamento para a bacia amazônica.",
-      "link": "https://capta.org.br/oportunidades/floresta-viva-aguas-do-sao-francisco/"
     }
   ],
   "gestao": {
     "prioridades": {
       "alta": [
-        "Análise detalhada do Edital Qualifica+ Manaus para submissão de proposta.",
-        "Monitoramento diário do Fundo Amazônia, Prosas e Mapa OSC IPEA para novos editais.",
-        "Contato com Sebrae AM, IEL AM, CIEE e FAS para fortalecer parcerias e identificar oportunidades conjuntas."
+        "Verificar a regularidade da AME-AMAZÔNIA no CADSUF da SUFRAMA",
+        "Mapear os requisitos do Edital Qualifica+ para submissão"
       ],
       "media": [
-        "Estudar o guia da Capta para elaboração de projetos socioambientais.",
-        "Explorar o modelo 'Floresta Viva' para adaptar a projetos na Amazônia.",
-        "Avaliar potencial de parceria com Instituto Localiza e Instituto MRV."
+        "Acompanhar as diretrizes de captação de recursos via fundos socioambientais e Fundo Amazônia"
       ],
       "baixa": [
-        "Disseminar informações sobre CADSUF para empreendedores parceiros.",
-        "Acompanhar desdobramentos da regularização fundiária quilombola para identificar pontos de apoio.",
-        "Explorar oportunidades com SESI/FIEAM para educação tecnológica."
+        "Monitorar as discussões sobre novas regras fiscais e impactos no terceiro setor"
       ]
     },
     "acoes": [
       {
-        "acao": "Analisar edital Qualifica+ Manaus e elaborar plano de ação para submissão.",
-        "responsavel": "Diretor(a) Executivo(a)",
-        "prazo": "7 dias"
-      },
-      {
-        "acao": "Designar equipe para monitoramento contínuo de editais no Fundo Amazônia, Prosas e Mapa OSC IPEA.",
-        "responsavel": "Diretor(a) de RIG",
+        "acao": "Conferir status do cadastro CADSUF junto à SUFRAMA",
+        "responsavel": "Diretor(a) Financeiro(a)",
         "prazo": "3 dias"
       },
       {
-        "acao": "Agendar reuniões com Sebrae AM, IEL AM, CIEE e FAS para alinhamento de parcerias.",
-        "responsavel": "Diretor(a) Presidente",
-        "prazo": "10 dias"
-      },
-      {
-        "acao": "Revisar o guia da Capta para projetos socioambientais e planejar workshop interno.",
+        "acao": "Analisar o edital Qualifica+ para estruturação de projeto de capacitação",
         "responsavel": "Diretor(a) Executivo(a)",
-        "prazo": "15 dias"
-      },
-      {
-        "acao": "Contatar Instituto Localiza e Instituto MRV para apresentar a AME-AMAZÔNIA e explorar sinergias.",
-        "responsavel": "Diretor(a) de Comunicação",
-        "prazo": "20 dias"
-      },
-      {
-        "acao": "Preparar material informativo sobre CADSUF para empreendedores.",
-        "responsavel": "Diretor(a) Financeiro(a)",
-        "prazo": "10 dias"
+        "prazo": "5 dias"
       }
     ]
   }
